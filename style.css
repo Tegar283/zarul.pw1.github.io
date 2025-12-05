@@ -1,0 +1,90 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.Car{
+    background-color:  rgb(226, 6, 6);
+    color: aliceblue;
+    text-align: center;
+    padding: 60px;
+    font-size: 20px;
+}
+
+nav{
+    background-color: rgb(255, 174, 0);
+    padding: 6px;
+}
+
+nav li{
+    list-style: none;
+    display: inline;
+    margin-right: 65px;
+    margin-left: 65px;
+}
+
+nav a{
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    font-weight: 400px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    font-weight: bold;
+    color: blue;
+}
+
+body{
+    font-family: 'Tahoma';
+}
+
+h2{
+    color: darkblue
+    ;
+}
+
+.card {
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px 0 black;
+    border-radius: 5px;
+}
+
+main {
+    padding: 20px;
+    overflow: auto;
+}
+
+#content{
+    width: 75%;
+    float: left;
+}
+
+.image{
+    width: 100%;
+    object-position: center;
+    object-fit: cover;
+    max-height: 300px;
+}
+
+.SosialMedia{
+    text-align: center;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+footer{
+    color: black;
+    padding: 35px;
+    background-color: rgb(255, 174, 0);
+    text-align: center;
+    font-weight: bold;
+}
+
+
+
+
